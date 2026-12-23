@@ -1,0 +1,8 @@
+Neural Deformable Optimizer (NeDO)
+Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen
+https://github.com/zhojyu/nedo
+See NeDO-Apache-2.0.txt. The inference port in backends/network.py is modified
+for single-graph NumPy and optional CUDA execution. model.npz contains the
+network tensors converted from the locally available Fabric Workshop vendor
+checkpoint 2026-12-05.pt. No optimizer state or Python pickle is required.
+The remaining simulation and Blender integration are independent implementations.
